@@ -1,0 +1,41 @@
+{
+  "protocol_version": 1,
+  "owner": "lemonhall",
+  "slug": "convenience-store",
+  "name": "Convenience Store",
+  "description": "A complete convenience-store interior with a counter, retail shelves, vending area, and seating.",
+  "i18n": {
+    "zh-CN": {
+      "name": "便利店",
+      "description": "完整的便利店室内场景，包含收银台、零售货架、自动售货区和座位区。"
+    },
+    "ja": {
+      "name": "コンビニ",
+      "description": "レジ、商品棚、自動販売機、イートイン席を備えたコンビニの店内シーン。"
+    }
+  },
+  "repository_url": "https://github.com/lemonhall/rmmz-scene-convenience-store",
+  "engines": {
+    "mz": ">=1.0.0",
+    "mv": null
+  },
+  "tags": ["shop", "interior", "modern", "convenience-store"],
+  "latest_version": "1.0.0",
+  "width": 25,
+  "height": 16,
+  "dependencies": {
+    "bundled": 1,
+    "external": 8
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/lemonhall/rmmz-scene-convenience-store/v1.0.0/releases/1.0.0/convenience-store-1.0.0.rmmzscene",
+      "package_sha256": "b497544c767c0730a40d35df95d09f57203124842ae3785da66d6c21cd04ec27",
+      "package_size": 146644,
+      "license": "CC-BY-4.0",
+      "source_note": "Original A5 tileset by lemonhall under CC BY 4.0. Eight external RPG Maker MZ assets are not included and require a valid RPG Maker MZ license.",
+      "published_at": "2026-08-02"
+    }
+  ]
+}
