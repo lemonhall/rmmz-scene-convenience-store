@@ -26,3 +26,7 @@ database record.
 
 The bundled custom A5 tileset is licensed under CC BY 4.0 by lemonhall. RPG Maker assets are not
 included and remain governed by their original license. JSON scene data and repository text are MIT.
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
